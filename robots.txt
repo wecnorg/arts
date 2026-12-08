@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://arts.wecn.org/sitemap.xml
+Sitemap: https://arts.wecn.org/sitemap-en.xml
